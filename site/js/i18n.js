@@ -1,5 +1,5 @@
 // Textes de l'interface et contenu des cartes (français).
-// Noms des cartes, craintes et phrases « Je crains… » : jeu Managers Fears de Jean-Christophe Pagès (coach-agile.com).
+// Noms des cartes, craintes et phrases « Je crains… » : jeu Managers Fears de Jean-Christophe Pagès (linkedin.com/in/jcpages).
 // Pièges, pas de côté et questions propres à chaque carte : rédaction originale pour cet outil.
 
 export const LANGS = ['fr'];

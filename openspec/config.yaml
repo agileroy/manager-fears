@@ -3,7 +3,7 @@ schema: spec-driven
 # Project context: constraints an agent cannot infer from the code.
 context: |
   Rédiger tous les artefacts OpenSpec (proposal, design, specs, tasks) en français.
-  Outil pour le jeu de cartes Managers Fears de Jean-Christophe Pagès (coach-agile.com) : les craintes des managers
+  Outil pour le jeu de cartes Managers Fears de Jean-Christophe Pagès (https://www.linkedin.com/in/jcpages/) : les craintes des managers
   face au lâcher-prise. Seul ou en groupe, sans publicité, dépôt public. Construit sur la base de Moving Motivators
   (https://github.com/agileroy/moving-motivators).
   Dix craintes : usefulness, capability, control, legitimacy, mastery, posture, distance, reputation, accountability, arbitration.
