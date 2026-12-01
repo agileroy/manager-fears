@@ -165,8 +165,9 @@ let detailId = null;
 export function cardDetailBody(id, lang, { aside = true } = {}) {
   const c = FEARS[id][lang];
   const tx = UI[lang];
+  const quote = c.quote.replace(/\.$/, '');
   return `<p class="fear-title">${esc(c.fear)}</p>
-    <blockquote class="tagline">${esc(`« ${c.quote.replace(/\.$/, '')} »`)}</blockquote>
+    <blockquote class="tagline">${esc(lang === 'fr' ? `« ${quote} »` : `“${quote}”`)}</blockquote>
     <p class="examples-label">${esc(tx.traps)}</p>
     <ul class="examples">${c.traps.map((e) => `<li>${esc(e)}</li>`).join('')}</ul>
     ${aside ? `<p class="examples-label">${esc(tx.stepsAside)}</p>

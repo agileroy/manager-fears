@@ -30,7 +30,7 @@ Nominatif ou anonyme, partage volontaire (jamais les actions ni les notes), retr
 
 ## Les ateliers
 
-`ateliers.html` résume les six formats du guide de facilitation de Jean-Christophe Pagès et dit, pour chacun, ce que l'outil apporte.
+`ateliers.html` reprend les six idées d'ateliers du guide de facilitation de Jean-Christophe Pagès (texte d'origine) et dit, pour chacune, ce que l'outil apporte.
 
 ## Architecture
 
@@ -38,7 +38,7 @@ Site statique (HTML, CSS, JavaScript en modules, sans build), publié sur GitHub
 
 - `site/js/core.js` : logique pure (classement, positions, top 3, compte rendu, fichiers), testée avec Node.js ;
 - `site/js/i18n.js` : textes et contenu des cartes, en français et en anglais (bouton FR / EN, ou `?lang=en`) ;
-- `site/js/icons.js` : pictogrammes originaux ;
+- `site/js/icons.js` et `site/img/cards/` : illustrations officielles des cartes (vignettes, et cartes entières sur la page des ateliers) ;
 - `site/js/app.js` : exercice ; `site/js/shared.js` : briques communes ; `site/js/guide.js` : page des ateliers ;
 - `site/js/team-core.js` : séances de groupe, logique pure (dont la comparaison des regards croisés) ;
 - `site/js/team-store.js` : seul module qui parle à Firebase ; `site/js/team-participant.js` ; `site/js/facilitator.js`.
@@ -75,4 +75,4 @@ Développement piloté par les spécifications avec [OpenSpec](https://github.co
 
 ## Droits
 
-Managers Fears est un jeu de cartes de [Jean-Christophe Pagès](https://www.linkedin.com/in/jcpages/), diffusé gratuitement avec son guide de facilitation. L'outil reprend les noms des cartes, les craintes et les phrases « Je crains… », et résume ses ateliers en citant la source ; les illustrations du jeu ne sont pas reprises. Pictogrammes, pièges, pas de côté, questions et code : création originale.
+Managers Fears est un jeu de cartes de [Jean-Christophe Pagès](https://www.linkedin.com/in/jcpages/). Ses illustrations (`site/img/cards/`), les textes des cartes et les ateliers de son guide de facilitation sont reproduits avec son accord écrit (page des ateliers : texte d'origine en français, traduit en anglais). Pièges, pas de côté et questions propres à chaque carte, ainsi que le code : ajouts de cet outil.

@@ -7,8 +7,8 @@ context: |
   face au lâcher-prise. Seul ou en groupe, sans publicité, dépôt public. Construit sur la base de Moving Motivators
   (https://github.com/agileroy/moving-motivators).
   Dix craintes : usefulness, capability, control, legitimacy, mastery, posture, distance, reputation, accountability, arbitration.
-  Noms, craintes et phrases « Je crains… » viennent du jeu ; pictogrammes, pièges, pas de côté et questions sont une création originale.
-  Les illustrations du jeu ne sont pas reprises.
+  Illustrations, noms, craintes, phrases « Je crains… » et ateliers viennent du jeu, reproduits avec l'accord écrit de l'auteur.
+  Pièges, pas de côté et questions propres à chaque carte sont des ajouts de l'outil.
   Interface en français et en anglais (site/js/i18n.js, mêmes clés dans les deux langues ; la page des ateliers a un bloc par langue).
   Noms anglais des cartes : Usefulness, Capability, Control, Legitimacy, Mastery, Stance, Perspective, Reputation, Accountability, Arbitration.
   Hébergement : site statique sur GitHub Pages (https://agileroy.github.io/manager-fears/), sans serveur.

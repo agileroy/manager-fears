@@ -1,12 +1,13 @@
 // Textes de l'interface et contenu des cartes (français et anglais).
 // Noms des cartes, craintes et phrases « Je crains… » : jeu Managers Fears de Jean-Christophe Pagès (linkedin.com/in/jcpages).
-// Pièges, pas de côté et questions propres à chaque carte : rédaction originale pour cet outil.
+// Illustrations (img/cards) et textes officiels reproduits avec l'accord de l'auteur.
+// Pièges, pas de côté et questions propres à chaque carte : ajouts de cet outil.
 
 export const LANGS = ['fr', 'en'];
 
 export const FEARS = {
   usefulness: {
-    hue: 36,
+    hue: 28,
     fr: {
       name: 'Utilité',
       fear: 'Crainte de devenir inutile',
@@ -45,7 +46,7 @@ export const FEARS = {
     },
   },
   capability: {
-    hue: 95,
+    hue: 96,
     fr: {
       name: 'Capacité',
       fear: 'Crainte de ne pas savoir manager autrement',
@@ -84,7 +85,7 @@ export const FEARS = {
     },
   },
   control: {
-    hue: 50,
+    hue: 45,
     fr: {
       name: 'Contrôle',
       fear: 'Crainte que l\'équipe parte dans tous les sens',
@@ -123,7 +124,7 @@ export const FEARS = {
     },
   },
   legitimacy: {
-    hue: 290,
+    hue: 318,
     fr: {
       name: 'Légitimité',
       fear: 'Crainte de ne plus être écouté ou suivi',
@@ -162,7 +163,7 @@ export const FEARS = {
     },
   },
   mastery: {
-    hue: 16,
+    hue: 14,
     fr: {
       name: 'Maîtrise',
       fear: 'Crainte que l\'info m\'échappe',
@@ -201,7 +202,7 @@ export const FEARS = {
     },
   },
   posture: {
-    hue: 228,
+    hue: 212,
     fr: {
       name: 'Posture',
       fear: 'Crainte de mal doser son intervention',
@@ -240,7 +241,7 @@ export const FEARS = {
     },
   },
   distance: {
-    hue: 172,
+    hue: 173,
     fr: {
       name: 'Recul',
       fear: 'Crainte de mal évaluer sans être dedans',
@@ -318,7 +319,7 @@ export const FEARS = {
     },
   },
   accountability: {
-    hue: 328,
+    hue: 336,
     fr: {
       name: 'Responsabilité',
       fear: 'Crainte d\'être tenu responsable si ça échoue',
@@ -408,11 +409,11 @@ export const UI = {
     stepOf: (n, total = 4) => `Étape ${n} sur ${total}`,
     back: 'Retour',
     next: 'Continuer',
-    footer: 'Managers Fears est un jeu de cartes de Jean-Christophe Pagès. Pictogrammes, pièges, pas de côté et questions de cet outil : création originale. Vos réponses restent dans ce navigateur.',
+    footer: 'Managers Fears est un jeu de cartes de Jean-Christophe Pagès, illustrations et textes reproduits avec son accord. Pièges, pas de côté et questions propres à chaque carte : ajouts de cet outil. Vos réponses restent dans ce navigateur.',
 
     // Étape 1
     s1Title: 'Découvrez les dix craintes',
-    s1Lede: 'Lâcher prise sur le contrôle réveille des craintes, souvent jamais dites. Ces dix cartes les nomment. Il n\'y a pas de bonne réponse : il s\'agit de voir lesquelles pèsent sur vous, aujourd\'hui. Vous lirez chaque carte en détail en la piochant, à l\'étape suivante.',
+    s1Lede: 'Ce jeu révèle les craintes et appréhensions courantes des managers face au lâcher-prise. Il a vocation à ouvrir la discussion en atelier, en coaching ou en formation pour créer un espace de partage authentique. Il n\'y a pas de bonne réponse : il s\'agit de voir lesquelles pèsent sur vous, aujourd\'hui.',
     s1DeckLabel: 'Les dix cartes',
     s1DeckHint: 'Touchez une carte pour lire la crainte qu\'elle nomme, si vous voulez la découvrir dès maintenant.',
     setupTitle: 'Votre séance',
@@ -574,7 +575,7 @@ export const UI = {
     linkedinLink: 'Jean-Christophe Pagès sur LinkedIn',
     skipLink: 'Aller au contenu',
     guideTitle: 'Les ateliers · Managers Fears',
-    guideCredit: 'Managers Fears est un jeu de cartes de Jean-Christophe Pagès. Ateliers résumés d\'après son guide de facilitation. Pictogrammes, pièges, pas de côté et questions de cet outil : création originale.',
+    guideCredit: 'Managers Fears est un jeu de cartes de Jean-Christophe Pagès. Illustrations, cartes et ateliers reproduits avec son accord. Pièges, pas de côté et questions propres à chaque carte : ajouts de cet outil.',
     teamConnecting: 'Connexion à la séance de groupe…',
     teamBadge: (title) => `Séance de groupe : ${title}`,
     teamIntroNamed: 'À la fin, vous pourrez partager votre classement (prénom, cartes et positions) avec l\'animateur. Vos actions et vos notes restent privées.',
@@ -722,11 +723,11 @@ export const UI = {
     stepOf: (n, total = 4) => `Step ${n} of ${total}`,
     back: 'Back',
     next: 'Continue',
-    footer: 'Managers Fears is a card game by Jean-Christophe Pagès. Icons, traps, side steps and questions in this tool: original work. Your answers stay in this browser.',
+    footer: 'Managers Fears is a card game by Jean-Christophe Pagès; illustrations and texts used with his permission. Traps, side steps and questions for each card: additions in this tool. Your answers stay in this browser.',
 
     // Step 1
     s1Title: 'Discover the ten fears',
-    s1Lede: 'Letting go of control stirs up fears that often go unspoken. These ten cards name them. There is no right answer: the point is to see which ones weigh on you today. You will read each card in detail as you draw it, in the next step.',
+    s1Lede: 'This game reveals the common fears and apprehensions managers have about letting go. It is meant to open the conversation in workshops, coaching or training, creating a space for authentic sharing. There is no right answer: the point is to see which ones weigh on you today.',
     s1DeckLabel: 'The ten cards',
     s1DeckHint: 'Tap a card to read the fear it names, if you want to discover it now.',
     setupTitle: 'Your session',
@@ -888,7 +889,7 @@ export const UI = {
     linkedinLink: 'Jean-Christophe Pagès on LinkedIn',
     skipLink: 'Skip to content',
     guideTitle: 'Workshops · Managers Fears',
-    guideCredit: 'Managers Fears is a card game by Jean-Christophe Pagès. Workshops summarised from his facilitation guide. Icons, traps, side steps and questions in this tool: original work.',
+    guideCredit: 'Managers Fears is a card game by Jean-Christophe Pagès. Illustrations, cards and workshops used with his permission (workshops translated). Traps, side steps and questions for each card: additions in this tool.',
     teamConnecting: 'Connecting to the group session…',
     teamBadge: (title) => `Group session: ${title}`,
     teamIntroNamed: 'At the end, you can share your ranking (first name, cards and positions) with the facilitator. Your actions and notes stay private.',

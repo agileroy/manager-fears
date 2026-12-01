@@ -11,9 +11,13 @@ function render() {
   applyStatic(lang);
   document.title = UI[lang].guideTitle;
   $$('[data-lang-block]').forEach((block) => { block.hidden = block.dataset.langBlock !== lang; });
+  // En français, les cartes officielles en entier ; en anglais, les cartes de l'outil (noms traduits).
   $$('[data-deck]').forEach((deck) => {
+    deck.classList.toggle('deck-strip--full', lang === 'fr');
     deck.innerHTML = Object.keys(FEARS)
-      .map((id) => `<li><button type="button" class="deck-card" data-detail="${id}" aria-label="${esc(FEARS[id][lang].name)}">${card(id, lang, 'mcard--board')}</button></li>`)
+      .map((id) => `<li><button type="button" class="deck-card" data-detail="${id}" aria-label="${esc(FEARS[id][lang].name)}">${lang === 'fr'
+        ? `<img class="deck-full" src="img/cards/${id}-carte.webp" alt="${esc(`${FEARS[id].fr.name} : ${FEARS[id].fr.quote}`)}" width="720" height="720" loading="lazy">`
+        : card(id, lang, 'mcard--board')}</button></li>`)
       .join('');
   });
   refreshCardDetail(lang);
