@@ -80,7 +80,7 @@ export async function copyText(text) {
 export const levelLabelsFor = (lang, mode) => (mode === 'change' ? UI[lang].levelsChange : UI[lang].levelsToday);
 
 export function card(id, lang, cls = '') {
-  return `<div class="mcard ${cls}" style="--h:${FEARS[id].hue}" data-id="${id}">${icon(id)}<span class="mcard-name">${esc(FEARS[id][lang].name)}</span></div>`;
+  return `<div class="mcard ${cls}" style="--h:${FEARS[id].hue};--band:${FEARS[id].band}" data-id="${id}">${icon(id)}<span class="mcard-name">${esc(FEARS[id][lang].name)}</span></div>`;
 }
 
 /** Classement en lecture seule (débrief des séances « regards croisés ») : de la moins présente à la plus forte. */

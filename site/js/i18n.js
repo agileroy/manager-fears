@@ -5,9 +5,11 @@
 
 export const LANGS = ['fr', 'en'];
 
+// band : couleur exacte du bandeau de la carte dans le jeu.
 export const FEARS = {
   usefulness: {
     hue: 28,
+    band: '#FF9436',
     fr: {
       name: 'Utilité',
       fear: 'Crainte de devenir inutile',
@@ -47,6 +49,7 @@ export const FEARS = {
   },
   capability: {
     hue: 96,
+    band: '#79C04A',
     fr: {
       name: 'Capacité',
       fear: 'Crainte de ne pas savoir manager autrement',
@@ -86,6 +89,7 @@ export const FEARS = {
   },
   control: {
     hue: 45,
+    band: '#FFC73A',
     fr: {
       name: 'Contrôle',
       fear: 'Crainte que l\'équipe parte dans tous les sens',
@@ -125,6 +129,7 @@ export const FEARS = {
   },
   legitimacy: {
     hue: 318,
+    band: '#B15292',
     fr: {
       name: 'Légitimité',
       fear: 'Crainte de ne plus être écouté ou suivi',
@@ -164,6 +169,7 @@ export const FEARS = {
   },
   mastery: {
     hue: 14,
+    band: '#F04C33',
     fr: {
       name: 'Maîtrise',
       fear: 'Crainte que l\'info m\'échappe',
@@ -203,6 +209,7 @@ export const FEARS = {
   },
   posture: {
     hue: 212,
+    band: '#2A68B1',
     fr: {
       name: 'Posture',
       fear: 'Crainte de mal doser son intervention',
@@ -242,6 +249,7 @@ export const FEARS = {
   },
   distance: {
     hue: 173,
+    band: '#1DB09E',
     fr: {
       name: 'Recul',
       fear: 'Crainte de mal évaluer sans être dedans',
@@ -281,6 +289,7 @@ export const FEARS = {
   },
   reputation: {
     hue: 356,
+    band: '#F77E76',
     fr: {
       name: 'Réputation',
       fear: 'Crainte d\'être vu comme absent ou laxiste',
@@ -320,6 +329,7 @@ export const FEARS = {
   },
   accountability: {
     hue: 336,
+    band: '#D74760',
     fr: {
       name: 'Responsabilité',
       fear: 'Crainte d\'être tenu responsable si ça échoue',
@@ -359,6 +369,7 @@ export const FEARS = {
   },
   arbitration: {
     hue: 200,
+    band: '#41A1D1',
     fr: {
       name: 'Arbitrage',
       fear: 'Crainte que rien n\'avance si je ne décide pas',

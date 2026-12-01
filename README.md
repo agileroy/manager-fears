@@ -34,6 +34,9 @@ Nominatif ou anonyme, partage volontaire (jamais les actions ni les notes), retr
 
 ## Architecture
 
+Thème aux couleurs du jeu : cramoisi de la couverture, cartes reproduites avec leur bandeau de couleur, titres en Bebas Neue et texte en Nunito (polices auto-hébergées dans `site/fonts`, licence SIL OFL), thème clair et sombre.
+
+
 Site statique (HTML, CSS, JavaScript en modules, sans build), publié sur GitHub Pages.
 
 - `site/js/core.js` : logique pure (classement, positions, top 3, compte rendu, fichiers), testée avec Node.js ;

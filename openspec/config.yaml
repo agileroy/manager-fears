@@ -21,5 +21,7 @@ context: |
   Le VPN de l'entreprise (proxy Zscaler) bloque Firebase : séance de groupe hors VPN ou depuis un téléphone.
   Stack : HTML/CSS/JavaScript vanilla en modules ES, sans framework ni étape de build (dossier site/).
   site/js/core.js et site/js/team-core.js : logique pure testée avec Node.js ; site/js/team-store.js seul module Firebase.
-  Thème clair / sombre mémorisé sous la même clé que la boîte à outils (agileroy.github.io/outils/).
+  Thème visuel aux couleurs du jeu : cramoisi #C8203F (barre du haut, bandeaux à rayures), cartes façon jeu (bandeau aux couleurs
+  exactes, nom en capitales, illustration sur fond blanc), Bebas Neue + Nunito auto-hébergées (site/fonts, licence OFL).
+  Thème clair / sombre (sombre : fond prune foncé, cartes blanches) mémorisé sous la même clé que la boîte à outils.
   Tests : npm test, à faire évoluer avec chaque changement de comportement ; la publication est bloquée si un test échoue.

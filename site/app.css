@@ -1,43 +1,58 @@
-/* Managers Fears : même famille visuelle que la boîte à outils (encre bleue, fond gris-bleu, Bricolage + Plex).
-   L'élément marquant, ce sont les cartes : une teinte par crainte (--h), posées sur un tapis. */
+/* Managers Fears : aux couleurs du jeu de Jean-Christophe Pagès.
+   Cramoisi de la couverture (barre du haut, en-têtes à rayures, bandeaux des encadrés), cartes du jeu
+   (bandeau de couleur, nom en capitales, illustration sur fond blanc), Bebas Neue pour les titres et Nunito pour le texte.
+   En sombre : la même chose sur un fond prune très foncé, les cartes restent blanches, comme posées sur une table. */
+
+@font-face { font-family: "Bebas Neue"; font-weight: 400; font-display: swap; src: url(fonts/bebas-neue-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 400; font-display: swap; src: url(fonts/nunito-latin-400-normal.woff2) format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 400; font-style: italic; font-display: swap; src: url(fonts/nunito-latin-400-italic.woff2) format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 600; font-display: swap; src: url(fonts/nunito-latin-600-normal.woff2) format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 700; font-display: swap; src: url(fonts/nunito-latin-700-normal.woff2) format("woff2"); }
+@font-face { font-family: "Nunito"; font-weight: 800; font-display: swap; src: url(fonts/nunito-latin-800-normal.woff2) format("woff2"); }
 
 :root {
-  --bg: #EEF1F6;
+  --bg: #FFFFFF;
   --surface: #FFFFFF;
-  --felt: #E3E8F1;
-  --lane: #D8DFEB;
-  --fg: #172033;
-  --muted: #586378;
-  --line: #CDD5E2;
-  --accent: #2348C9;
+  --felt: #F7F1F2;
+  --lane: #EEE3E6;
+  --fg: #241B1E;
+  --muted: #6A5F63;
+  --line: #EADDE0;
+  --accent: #C8203F;
   --accent-ink: #FFFFFF;
-  --accent-soft: #E1E8FB;
+  --accent-soft: #FBE3E8;
   --danger: #B42318;
-  --rule: #2348C9;
+  --rule: #C8203F;
+  --brand: #C8203F;          /* barre du haut, en-têtes, bandeaux */
+  --brand-ink: #FFFFFF;
+  --stripes: rgba(255, 255, 255, .06);
+  --card-face: #FFFFFF;      /* les cartes restent blanches, comme les vraies */
   /* teintes des cartes : saturation et luminosité par rôle */
-  --c-bg: 70% 95%;
-  --c-edge: 45% 80%;
+  --c-bg: 70% 96%;
+  --c-edge: 45% 82%;
   --c-ink: 60% 30%;
   --c-band: 62% 46%;
-  --shadow: 0 1px 0 rgba(23, 32, 51, .06), 0 10px 22px -16px rgba(23, 32, 51, .45);
-  --display: "Bricolage Grotesque", "Avenir Next", "Segoe UI", system-ui, sans-serif;
-  --body: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  --shadow: 0 2px 0 rgba(60, 10, 20, .04), 0 16px 32px -22px rgba(60, 10, 20, .5);
+  --display: "Bebas Neue", "Oswald", "Arial Narrow", sans-serif;
+  --body: "Nunito", "Segoe UI", system-ui, sans-serif;
   color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
-    --bg: #0F1420; --surface: #171E2D; --felt: #131A28; --lane: #1B2335; --fg: #E6EAF2; --muted: #9AA5BA;
-    --line: #2A3448; --accent: #8EA8FF; --accent-ink: #0F1420; --accent-soft: #1F2B4D; --danger: #FF8A7A; --rule: #8EA8FF;
-    --c-bg: 28% 19%; --c-edge: 30% 32%; --c-ink: 75% 80%; --c-band: 60% 62%;
-    --shadow: 0 1px 0 rgba(0, 0, 0, .3), 0 12px 24px -16px rgba(0, 0, 0, .8);
+    --bg: #161015; --surface: #211920; --felt: #1B141A; --lane: #2B2129; --fg: #F4ECEE; --muted: #B8A8AE;
+    --line: #3A2C35; --accent: #FF7A93; --accent-ink: #1B0E12; --accent-soft: #3D1A25; --danger: #FF8A7A; --rule: #FF7A93;
+    --brand: #A3193A; --brand-ink: #FFFFFF; --stripes: rgba(255, 255, 255, .045);
+    --c-bg: 26% 17%; --c-edge: 28% 30%; --c-ink: 75% 82%; --c-band: 60% 62%;
+    --shadow: 0 2px 0 rgba(0, 0, 0, .3), 0 16px 32px -20px rgba(0, 0, 0, .9);
     color-scheme: dark;
   }
 }
 :root[data-theme="dark"] {
-  --bg: #0F1420; --surface: #171E2D; --felt: #131A28; --lane: #1B2335; --fg: #E6EAF2; --muted: #9AA5BA;
-  --line: #2A3448; --accent: #8EA8FF; --accent-ink: #0F1420; --accent-soft: #1F2B4D; --danger: #FF8A7A; --rule: #8EA8FF;
-  --c-bg: 28% 19%; --c-edge: 30% 32%; --c-ink: 75% 80%; --c-band: 60% 62%;
-  --shadow: 0 1px 0 rgba(0, 0, 0, .3), 0 12px 24px -16px rgba(0, 0, 0, .8);
+  --bg: #161015; --surface: #211920; --felt: #1B141A; --lane: #2B2129; --fg: #F4ECEE; --muted: #B8A8AE;
+  --line: #3A2C35; --accent: #FF7A93; --accent-ink: #1B0E12; --accent-soft: #3D1A25; --danger: #FF8A7A; --rule: #FF7A93;
+  --brand: #A3193A; --brand-ink: #FFFFFF; --stripes: rgba(255, 255, 255, .045);
+  --c-bg: 26% 17%; --c-edge: 28% 30%; --c-ink: 75% 82%; --c-band: 60% 62%;
+  --shadow: 0 2px 0 rgba(0, 0, 0, .3), 0 16px 32px -20px rgba(0, 0, 0, .9);
   color-scheme: dark;
 }
 
@@ -666,7 +681,7 @@ body.has-detail main.wrap { padding-bottom: 260px; }
   /* Toujours imprimé en clair, même en thème sombre (spécificité supérieure aux règles du thème). */
   :root:root:root {
     --bg: #fff; --surface: #fff; --felt: #fff; --lane: #E3E8F1; --fg: #000; --muted: #333; --line: #CDD5E2;
-    --accent: #2348C9; --rule: #2348C9;
+    --accent: #C8203F; --rule: #C8203F; --brand: #C8203F; --card-face: #fff;
     --c-bg: 70% 95%; --c-edge: 45% 80%; --c-ink: 60% 30%; --c-band: 62% 46%;
     color-scheme: light;
   }
@@ -712,3 +727,89 @@ body.has-detail main.wrap { padding-bottom: 260px; }
 .deck-strip--full { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 12px; }
 .deck-strip--full .deck-card { padding: 0; border: 0; background: none; border-radius: 12px; overflow: hidden; box-shadow: var(--shadow, 0 2px 8px rgb(0 0 0 / .12)); cursor: pointer; width: 100%; }
 .deck-full { display: block; width: 100%; height: auto; }
+
+
+/* ==========================================================================
+   Thème « Couverture » : aux couleurs du jeu
+   ========================================================================== */
+
+html, body { overflow-x: clip; }
+.stripes, .topbar, .intro::before, .panel > h2:first-child {
+  background-image: repeating-linear-gradient(-35deg, var(--stripes) 0 22px, transparent 22px 44px);
+}
+
+/* Barre du haut cramoisie */
+.topbar { background-color: var(--brand); border-bottom: 0; color: var(--brand-ink); }
+.brand { color: var(--brand-ink); font-family: var(--display); font-weight: 400; font-size: 28px; letter-spacing: .03em; }
+.host-tag { background: rgba(255, 255, 255, .16); color: var(--brand-ink); border-color: rgba(255, 255, 255, .35); }
+.stepper button { color: rgba(255, 255, 255, .82); }
+.stepper button:disabled { color: rgba(255, 255, 255, .5); }
+.stepper button[aria-current] { color: #fff; }
+.stepper .step-n { border-color: rgba(255, 255, 255, .7); color: #fff; background: transparent; }
+.stepper button[aria-current] .step-n { background: #fff; color: var(--brand); border-color: #fff; }
+.lang { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .4); }
+.lang button { color: #fff; }
+.lang button[aria-pressed="true"] { background: #fff; color: var(--brand); }
+.theme-toggle { background: rgba(255, 255, 255, .14); border-color: rgba(255, 255, 255, .4); color: #fff; }
+.topbar :focus-visible { outline-color: #fff; }
+
+/* En-tête de chaque étape : bandeau cramoisi pleine largeur */
+.intro { position: relative; isolation: isolate; color: var(--brand-ink); padding: 34px 0 30px; margin-bottom: 4px; }
+.intro { max-width: none; }
+.intro > * { max-width: 70ch; }
+.intro::before { content: ""; position: absolute; z-index: -1; top: 0; bottom: 0; left: calc(50% - 50vw); width: 100vw; background-color: var(--brand); }
+/* le bandeau touche la barre du haut */
+main.wrap > .intro:first-child, .guide-main > .stack > .intro:first-child { margin-top: calc(-1 * clamp(24px, 4vw, 44px)); }
+.intro h1 { color: #fff; font-family: var(--display); font-weight: 400; font-size: clamp(46px, 7vw, 82px); letter-spacing: .01em; text-transform: uppercase; line-height: .95; }
+.intro .lede, .intro p, .intro .hint, .intro .resume, .intro .resume-hint { color: rgba(255, 255, 255, .92); }
+.intro a, .intro .link-btn, .intro .back-link { color: #fff; }
+.intro :focus-visible { outline-color: #fff; }
+
+/* Titres en Bebas Neue */
+h2, h3, h4 { font-family: var(--display); font-weight: 400; letter-spacing: .02em; }
+h2 { font-size: 27px; }
+h3 { font-size: 23px; }
+h4 { font-size: 21px; }
+
+/* Encadrés : sans bordure, titre sur un bandeau cramoisi */
+.panel { border: 0; border-radius: 16px; box-shadow: var(--shadow); background: var(--surface); }
+.panel > h2:first-child { background-color: var(--brand); color: var(--brand-ink); margin: -20px -20px 4px; padding: 10px 20px 8px; border-radius: 16px 16px 0 0; }
+.panel > h2:first-child label { color: inherit; }
+.panel--priority, .panel--attention, .panel--discussion { border-top: 0; }
+.panel--attention > h2:first-child { background-color: #E0782B; }
+.btn-primary { background: var(--brand); color: #fff; border-radius: 999px; font-weight: 800; }
+.btn { border-radius: 999px; }
+
+/* Les cartes, comme dans le jeu */
+.mcard { background: var(--card-face); border: 0; padding: 0 0 8px; gap: 4px; justify-content: flex-start; border-radius: 10px; color: #2B2326; }
+.mcard::before { display: none; }
+.mcard-name { order: -1; align-self: stretch; background: var(--band, hsl(var(--h) var(--c-band))); color: #fff; font-family: var(--display); font-weight: 400;
+  font-size: clamp(10px, 16cqi, 24px); letter-spacing: .01em; text-transform: uppercase; padding: 7% 4px 5%; line-height: 1;
+  hyphens: none; overflow-wrap: normal; white-space: nowrap; overflow: hidden; text-overflow: clip; text-align: center; }
+.mcard-icon.mcard-ill { width: 82%; margin: auto; border-radius: 0; }
+.mcard--mini { padding: 0; justify-content: center; }
+.mcard--mini .mcard-icon.mcard-ill { width: 90%; }
+.mcard--full { padding: 0 0 14px; }
+.mcard--full .mcard-name { font-size: 28px; }
+@media (max-width: 760px) {
+  .mcard--board { border-left: 8px solid var(--band) !important; padding: 4px 10px; justify-content: flex-start; }
+  .mcard--board .mcard-name { order: 0; align-self: auto; background: none; color: var(--band); padding: 0; font-size: clamp(14px, 12.5cqi, 21px); text-align: left; }
+  .mcard--board .mcard-icon.mcard-ill { width: 34px; margin: 0; }
+}
+.mlane .tlane-head .mcard { border-left: 8px solid var(--band); }
+.mlane .tlane-head .mcard-name { order: 0; align-self: auto; background: none; color: var(--band); padding: 0; font-size: 21px; text-align: left; }
+.mlane .tlane-head .mcard-icon.mcard-ill { width: 30px; margin: 0; }
+@media (min-width: 761px) {
+  .tlane-head .mcard--board .mcard-name { font-size: clamp(9px, 15cqi, 18px); }
+}
+
+/* Encarts teintés de la couleur de la carte */
+.insight { border-color: transparent; border-left: 5px solid var(--band, hsl(var(--h) var(--c-band))); }
+blockquote.tagline { border-left-color: var(--band, var(--brand)); }
+.card-detail { border-top-color: var(--band, var(--brand)); }
+
+/* Pied de page */
+.footer a { color: var(--accent); }
+.stepper button:not(:disabled):hover { color: #fff; background: rgba(255, 255, 255, .14); }
+.brand-mark { filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .2)); }
+.intro .archive-note, .intro .count-pill { background: rgba(255, 255, 255, .16); color: #fff; border-color: rgba(255, 255, 255, .35); }

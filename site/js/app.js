@@ -597,7 +597,7 @@ function insight(item, kind) {
   } else {
     body = `<ul class="questions"><li>${esc(kind === 'rising' ? tx.risingQuestion : tx.easingQuestion)}</li></ul>`;
   }
-  return `<li class="insight" style="--h:${FEARS[item.id].hue}">
+  return `<li class="insight" style="--h:${FEARS[item.id].hue};--band:${FEARS[item.id].band}">
     <div class="insight-head">
       ${card(item.id, 'mcard--mini')}
       <div>

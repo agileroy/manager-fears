@@ -206,7 +206,7 @@ function teamBoard(rows) {
 
 function insightList(items, meta2) {
   if (!items.length) return `<p class="empty">${esc(t().fNothing)}</p>`;
-  return `<ul class="insights">${items.map((r) => `<li class="insight" style="--h:${FEARS[r.id].hue}">
+  return `<ul class="insights">${items.map((r) => `<li class="insight" style="--h:${FEARS[r.id].hue};--band:${FEARS[r.id].band}">
     <div class="insight-head">${card(r.id, lang, 'mcard--mini')}<div><h4>${esc(m(r.id).name)}</h4><p class="insight-meta">${esc(meta2(r))}</p></div></div>
   </li>`).join('')}</ul>`;
 }
@@ -271,7 +271,7 @@ function mirrorBoard(v) {
         const lo = r.gap === null ? null : Math.min(r.self, r.team);
         const hi = r.gap === null ? null : Math.max(r.self, r.team);
         const wide = r.gap !== null && Math.abs(r.gap) >= 2;
-        return `<li class="mlane" style="--h:${FEARS[r.id].hue}">
+        return `<li class="mlane" style="--h:${FEARS[r.id].hue};--band:${FEARS[r.id].band}">
         <div class="tlane-head">${card(r.id, lang, 'mcard--board')}</div>
         <div class="mtrack" role="img" aria-label="${esc(tx.fMirrorRowLabel(m(r.id).name, r.self === null ? null : avg1(r.self), r.team === null ? null : avg1(r.team)))}">
           <span class="mline"></span>
