@@ -1,6 +1,6 @@
 # Managers Fears
 
-Outil en ligne pour le jeu de cartes **Managers Fears** de [Jean-Christophe Pagès](https://coach-agile.com/) : dix cartes qui nomment les craintes des managers face au lâcher-prise. Seul, en coaching ou en groupe : classer ses craintes, voir comment elles évoluent, en tirer des actions concrètes.
+Outil en ligne pour le jeu de cartes **Managers Fears** de [Jean-Christophe Pagès](https://coach-agile.com/) ([LinkedIn](https://www.linkedin.com/in/jcpages/)) : dix cartes qui nomment les craintes des managers face au lâcher-prise. Seul, en coaching ou en groupe : classer ses craintes, voir comment elles évoluent, en tirer des actions concrètes.
 
 **Ouvrir l'outil :** https://agileroy.github.io/manager-fears/ · **Les ateliers :** https://agileroy.github.io/manager-fears/ateliers.html
 
@@ -75,4 +75,4 @@ Développement piloté par les spécifications avec [OpenSpec](https://github.co
 
 ## Droits
 
-Managers Fears est un jeu de cartes de Jean-Christophe Pagès, diffusé gratuitement avec son guide de facilitation. L'outil reprend les noms des cartes, les craintes et les phrases « Je crains… », et résume ses ateliers en citant la source ; les illustrations du jeu ne sont pas reprises. Pictogrammes, pièges, pas de côté, questions et code : création originale.
+Managers Fears est un jeu de cartes de Jean-Christophe Pagès ([coach-agile.com](https://coach-agile.com/), [LinkedIn](https://www.linkedin.com/in/jcpages/)), diffusé gratuitement avec son guide de facilitation. L'outil reprend les noms des cartes, les craintes et les phrases « Je crains… », et résume ses ateliers en citant la source ; les illustrations du jeu ne sont pas reprises. Pictogrammes, pièges, pas de côté, questions et code : création originale.

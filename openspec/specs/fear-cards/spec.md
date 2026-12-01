@@ -14,4 +14,4 @@ L'outil SHALL proposer dix cartes, dans cet ordre d'identifiants : usefulness (U
 - **THEN** un panneau non modal montre la crainte, la phrase « Je crains… », les pièges et les pas de côté
 
 ### Requirement: Crédit
-Chaque page SHALL créditer Jean-Christophe Pagès et lier coach-agile.com ; le pied de page SHALL distinguer ce qui vient du jeu de ce qui est une création de l'outil.
+Chaque page SHALL créditer Jean-Christophe Pagès et lier coach-agile.com et son profil LinkedIn ; le pied de page SHALL distinguer ce qui vient du jeu de ce qui est une création de l'outil.
