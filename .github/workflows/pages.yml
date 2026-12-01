@@ -53,6 +53,8 @@ jobs:
           grep -q '"managerFears"' database.rules.json
           key="$RUNNER_TEMP/firebase-sa.json"
           printf '%s' "$FIREBASE_SERVICE_ACCOUNT" > "$key"
+          # Diagnostic sans secret : quel compte de service, pour quel projet.
+          node -e 'const k=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));console.log("Compte de service :",k.client_email,"· projet :",k.project_id,"· type :",k.type)' "$key" || echo "::error::Le secret FIREBASE_SERVICE_ACCOUNT n'est pas un JSON valide."
           GOOGLE_APPLICATION_CREDENTIALS="$key" npx --yes firebase-tools@15 deploy --only database --non-interactive
           rm -f "$key"
 
