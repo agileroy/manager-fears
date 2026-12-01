@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Les ateliers · Managers Fears</title>
+  <meta name="description" content="Six formats d'atelier pour animer Managers Fears, seul, en coaching ou en groupe, et comment les faire avec l'outil.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <script>
+    try { var th = localStorage.getItem('theme'); if (th === 'light' || th === 'dark') document.documentElement.dataset.theme = th; } catch (e) {}
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&display=swap">
+  <link rel="stylesheet" href="app.css?v=__VERSION__">
+  <script type="module" src="js/guide.js?v=__VERSION__"></script>
+</head>
+<body class="guide">
+  <a class="skip" href="#main">Aller au contenu</a>
+  <header class="topbar topbar--host">
+    <a class="brand" href="./">
+      <svg class="brand-mark" viewBox="0 0 40 32" aria-hidden="true">
+        <rect x="3" y="7" width="13" height="19" rx="2.5" transform="rotate(-12 9.5 16.5)" fill="#2F7FC1"/>
+        <rect x="24" y="7" width="13" height="19" rx="2.5" transform="rotate(12 30.5 16.5)" fill="#F08A24"/>
+        <rect x="13.5" y="4" width="13" height="19" rx="2.5" fill="#C8203F"/>
+        <path d="M17.5 11.5c0-2 1.6-3.3 3.5-3.3s3.5 1.3 3.5 3.3c0 2.6-3.5 3-3.5 5.2M21 19.6v.1" fill="none" stroke="#fff" stroke-width="1.9" stroke-linecap="round"/>
+      </svg>
+      <span>Managers Fears</span>
+    </a>
+    <span class="host-tag">Les ateliers</span>
+    <div class="tools">
+      <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Passer en thème sombre">
+        <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+        <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main class="wrap stack guide-main" id="main">
+    <div class="intro">
+      <p class="hint"><a class="back-link" href="./?accueil=1">Retour à l'accueil</a></p>
+      <h1 tabindex="-1">Animer Managers Fears</h1>
+      <p class="lede">Jean-Christophe Pagès a conçu ce jeu pour rendre visibles les craintes, souvent jamais dites, qui retiennent les managers de lâcher prise sur le contrôle. Il sert à ouvrir la discussion en atelier, en coaching ou en formation. Voici six façons de le jouer, résumées d'après son guide de facilitation, et ce que l'outil fait pour chacune.</p>
+      <p class="resume">Le guide d'origine : <a href="https://coach-agile.com/wp-content/uploads/2026/01/Managers-Fears-Guide-de-facilitation.pdf" target="_blank" rel="noopener">Managers Fears, guide de facilitation (PDF)</a>, sur <a href="https://coach-agile.com/" target="_blank" rel="noopener">coach-agile.com</a>.</p>
+    </div>
+
+    <section aria-labelledby="deck-title">
+      <h2 id="deck-title">Les dix cartes</h2>
+      <ul class="deck-strip" id="deck" aria-label="Les dix cartes"></ul>
+      <p class="hint deck-hint">Touchez une carte pour lire la crainte, ses pièges et des pas de côté.</p>
+    </section>
+
+    <nav class="panel guide-toc" aria-labelledby="toc-title">
+      <h2 id="toc-title">Six formats</h2>
+      <ol>
+        <li><a href="#atelier-1">Craintes et situation</a> <span>seul ou en groupe · 60 à 120 min</span></li>
+        <li><a href="#atelier-2">Le top 3 toxique</a> <span>seul ou petit groupe · 30 à 45 min</span></li>
+        <li><a href="#atelier-3">Craintes et perception</a> <span>manager et équipe · 45 à 60 min</span></li>
+        <li><a href="#atelier-4">Crainte, piège et pas de côté</a> <span>seul ou petit groupe · 45 min</span></li>
+        <li><a href="#atelier-5">Retour vers le futur</a> <span>seul ou petit groupe · 45 à 90 min</span></li>
+        <li><a href="#atelier-6">Qui pense quoi</a> <span>entre managers · 45 à 60 min</span></li>
+      </ol>
+    </nav>
+
+    <article class="panel workshop" id="atelier-1" aria-labelledby="w1">
+      <p class="workshop-meta">Atelier 1 · seul ou en groupe · 60 à 120 min</p>
+      <h2 id="w1">Craintes et situation</h2>
+      <p><strong>Pour</strong> relier ses craintes à une situation concrète, et commencer à les dépasser.</p>
+      <ol class="workshop-steps">
+        <li><strong>Classer.</strong> Le manager range ses dix cartes, de la crainte la plus forte à la moins présente.</li>
+        <li><strong>S'auto-diagnostiquer.</strong> Pour chaque carte : quelle posture reflète-t-elle ? En quoi m'aide-t-elle, en quoi me freine-t-elle ? Quelle situation l'a renforcée, ou atténuée, récemment ? Et plus largement : quelle crainte n'ai-je jamais nommée ? Laquelle ai-je déjà dépassée, et comment ?</li>
+        <li><strong>Poser une situation de changement</strong> (passage en agile, réorganisation…) et déplacer chaque carte : vers le haut si elle augmente la crainte, vers le bas si elle l'atténue, au centre si elle ne change rien.</li>
+        <li><strong>Cibler une action.</strong> Choisir la ou les cartes à travailler en priorité, et une situation concrète, cette semaine, pour s'entraîner à dépasser la crainte, avec ou sans coach.</li>
+      </ol>
+      <p class="workshop-variant"><strong>Variante entre managers :</strong> chacun partage son classement, et l'on se fait des retours croisés.</p>
+      <p class="workshop-tool"><strong>Avec l'outil :</strong> <a href="./">l'exercice</a>, sujet « L'effet d'un changement » (ou « Mes craintes aujourd'hui » sans situation précise). Le débrief reprend les questions d'auto-diagnostic et se termine par les actions. Pour la variante, créez une <a href="equipe.html">séance de groupe</a> « Entre managers ».</p>
+    </article>
+
+    <article class="panel workshop" id="atelier-2" aria-labelledby="w2">
+      <p class="workshop-meta">Atelier 2 · seul ou petit groupe · 30 à 45 min</p>
+      <h2 id="w2">Le top 3 toxique</h2>
+      <p><strong>Pour</strong> repérer les trois craintes qui pèsent le plus sur le comportement de tous les jours.</p>
+      <ol class="workshop-steps">
+        <li><strong>Tirer à l'instinct</strong> les trois cartes qui bloquent le plus aujourd'hui, sans trop réfléchir.</li>
+        <li><strong>S'auto-diagnostiquer</strong> sur chacune : en quoi elle m'aide, en quoi elle me freine, ce qui l'a renforcée ou atténuée récemment.</li>
+        <li><strong>Cibler une action :</strong> une seule carte, et une situation concrète, cette semaine, pour s'entraîner.</li>
+      </ol>
+      <p class="workshop-variant"><strong>Variante :</strong> un binôme joue le miroir, en racontant ce qu'il a vu faire en lien avec cette crainte.</p>
+      <p class="workshop-tool"><strong>Avec l'outil :</strong> classez rapidement les cartes dans <a href="./">l'exercice</a> ; le débrief met en avant vos trois craintes les plus fortes, avec les questions et un bouton pour ajouter l'action.</p>
+    </article>
+
+    <article class="panel workshop" id="atelier-3" aria-labelledby="w3">
+      <p class="workshop-meta">Atelier 3 · manager et collaborateurs · 45 à 60 min</p>
+      <h2 id="w3">Craintes et perception</h2>
+      <p><strong>Pour</strong> relier les craintes du manager aux comportements que son équipe perçoit.</p>
+      <ol class="workshop-steps">
+        <li><strong>Classement secret :</strong> le manager range ses dix cartes, de la plus forte à la moins présente.</li>
+        <li><strong>Retournement de regard :</strong> les collaborateurs reçoivent les mêmes cartes et les rangent selon ce qu'ils perçoivent chez leur manager.</li>
+        <li><strong>Confrontation en douceur :</strong> on compare le vécu du manager et la perception de l'équipe. Qu'est-ce qui surprend ? Comment aider le manager à lâcher prise ? De quoi a-t-il besoin pour cela ?</li>
+      </ol>
+      <p class="workshop-tool"><strong>Avec l'outil :</strong> créez une <a href="equipe.html">séance de groupe</a> « Regards croisés » avec le prénom du manager. Chacun ouvre le lien, indique son rôle, classe, puis partage. La page d'animation compare les deux regards carte par carte et fait ressortir les écarts : craintes plus fortes que ce qui se voit, et plus visibles que ce qui est ressenti.</p>
+    </article>
+
+    <article class="panel workshop" id="atelier-4" aria-labelledby="w4">
+      <p class="workshop-meta">Atelier 4 · seul ou petit groupe · 45 min</p>
+      <h2 id="w4">Crainte, piège et pas de côté</h2>
+      <p><strong>Pour</strong> transformer une crainte en stratégie d'évitement visible, puis en levier d'action.</p>
+      <ol class="workshop-steps">
+        <li><strong>Choisir une carte :</strong> la crainte qui a le plus freiné ces derniers mois.</li>
+        <li><strong>Explorer :</strong> quel piège comportemental elle fait répéter (sur-contrôle, non-délégation, micro-management, silence…) ? Quelle intention se cache derrière (envie de bien faire, besoin de reconnaissance, quête de légitimité) ?</li>
+        <li><strong>Faire un pas de côté :</strong> imaginer un comportement à tester qui réduit la crainte sans renier l'intention. Par exemple, pour garder un œil sur l'information produit, organiser un point hebdomadaire sur les retours clients plutôt que relire tous les tickets, ou venir aux Sprint Reviews et y apporter du feedback.</li>
+      </ol>
+      <p class="workshop-tool"><strong>Avec l'outil :</strong> chaque carte propose des pièges fréquents et des pas de côté à essayer, pour amorcer la réflexion ; le débrief les reprend sous « Faire un pas de côté » pour vos trois craintes les plus fortes.</p>
+    </article>
+
+    <article class="panel workshop" id="atelier-5" aria-labelledby="w5">
+      <p class="workshop-meta">Atelier 5 · seul ou petit groupe · 45 à 90 min</p>
+      <h2 id="w5">Retour vers le futur</h2>
+      <p><strong>Pour</strong> se projeter dans un avenir où la crainte a été dépassée.</p>
+      <ol class="workshop-steps">
+        <li>Chacun choisit, seul, la crainte qu'il souhaite le plus dépasser.</li>
+        <li>Il imagine une scène, dans six mois, où elle ne le freine plus : que fait-il de différent ? Quelle posture a-t-il ? Que disent les autres de lui ?</li>
+        <li>En binôme, l'autre l'aide à préciser cette vision : il questionne, reformule, challenge.</li>
+        <li>Chacun définit un petit pas concret vers cette version future.</li>
+      </ol>
+      <p class="workshop-variant">Une projection positive aide à ancrer des changements de comportement réalistes.</p>
+      <p class="workshop-tool"><strong>Avec l'outil :</strong> cet atelier se joue surtout en conversation. Les cartes (ci-dessus) servent de support, et le petit pas peut être noté comme action à la fin de <a href="./">l'exercice</a>.</p>
+    </article>
+
+    <article class="panel workshop" id="atelier-6" aria-labelledby="w6">
+      <p class="workshop-meta">Atelier 6 · entre managers · 45 à 60 min</p>
+      <h2 id="w6">Qui pense quoi</h2>
+      <p><strong>Pour</strong> ouvrir un dialogue entre managers sur leurs perceptions partagées.</p>
+      <ol class="workshop-steps">
+        <li>Afficher les dix cartes, au mur, sur une table ou au sol.</li>
+        <li>Chaque participant colle un post-it à son prénom sous trois cartes : une crainte qu'il ressent souvent, une crainte qu'il juge légitime chez les autres, une crainte qu'il ne comprend pas ou n'a jamais ressentie.</li>
+        <li>Lire ensemble le résultat.</li>
+        <li>Débattre : pourquoi certaines craintes sont-elles plus partagées ? D'où viennent-elles ? Que disent-elles de notre culture managériale ?</li>
+        <li>Décider d'une ou plusieurs actions concrètes pour faire progresser cette culture.</li>
+      </ol>
+      <p class="workshop-variant">Croiser les regards crée un climat de compréhension mutuelle, sans stigmatiser personne.</p>
+      <p class="workshop-tool"><strong>Avec l'outil :</strong> le mur de post-its reste le plus vivant. Pour une version à distance, une <a href="equipe.html">séance de groupe</a> « Entre managers » (anonyme si besoin) montre les craintes les plus partagées et celles qui montent, avec les mêmes questions de débat.</p>
+    </article>
+  </main>
+
+  <footer class="wrap footer">
+    <p>Managers Fears est un jeu de cartes de Jean-Christophe Pagès. Ateliers résumés d'après son guide de facilitation. Pictogrammes, pièges, pas de côté et questions de cet outil : création originale.</p>
+    <p><a href="./">L'exercice</a> · <a href="equipe.html">Animer une séance de groupe</a> · <a href="https://agileroy.github.io/outils/">Boîte à outils</a> · <a href="https://coach-agile.com/" target="_blank" rel="noopener">Jean-Christophe Pagès</a></p>
+  </footer>
+  <div class="toast" id="toast" role="status" hidden></div>
+  <div class="sr-only" id="live" aria-live="polite"></div>
+</body>
+</html>

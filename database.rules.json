@@ -1,0 +1,94 @@
+{
+  "rules": {
+    ".read": false,
+    ".write": false,
+    "managerFears": {
+      "keys": {
+        "$sid": {
+          ".write": "auth != null && ((!data.exists() && newData.exists() && !root.child('managerFears/sessions/' + $sid).exists()) || (!newData.exists() && root.child('managerFears/sessions/' + $sid + '/owners/' + auth.uid).exists()))",
+          ".validate": "$sid.matches(/^[a-z0-9]{12}$/) && newData.isString() && newData.val().matches(/^[a-z0-9]{24}$/)"
+        }
+      },
+      "sessions": {
+        "$sid": {
+          ".write": "auth != null && !newData.exists() && root.child('managerFears/sessions/' + $sid + '/owners/' + auth.uid).exists()",
+          ".validate": "$sid.matches(/^[a-z0-9]{12}$/) && newData.child('meta').exists()",
+          "meta": {
+            ".read": "auth != null",
+            ".write": "auth != null && ((!data.exists() && newData.exists() && newData.parent().child('owners').child(auth.uid).exists()) || (data.exists() && newData.exists() && root.child('managerFears/sessions/' + $sid + '/owners/' + auth.uid).exists()))",
+            ".validate": "newData.hasChildren(['title', 'kind', 'mode', 'named', 'closed', 'createdAt'])",
+            "title": {
+              ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 80"
+            },
+            "kind": {
+              ".validate": "newData.isString() && (newData.val() === 'peers' || newData.val() === 'mirror') && (!data.exists() || newData.val() === data.val())"
+            },
+            "mode": {
+              ".validate": "newData.isString() && (newData.val() === 'today' || (newData.val() === 'change' && newData.parent().child('kind').val() === 'peers'))"
+            },
+            "change": {
+              ".validate": "newData.isString() && newData.val().length <= 200"
+            },
+            "manager": {
+              ".validate": "newData.isString() && newData.val().length <= 50 && (newData.parent().child('kind').val() === 'mirror' || newData.val() === '')"
+            },
+            "named": {
+              ".validate": "newData.isBoolean() && (!data.exists() || newData.val() === data.val())"
+            },
+            "closed": {
+              ".validate": "newData.isBoolean()"
+            },
+            "createdAt": {
+              ".validate": "newData.isNumber() && ((data.exists() && newData.val() === data.val()) || (!data.exists() && newData.val() === now))"
+            },
+            "$other": {
+              ".validate": false
+            }
+          },
+          "owners": {
+            ".read": "auth != null && data.child(auth.uid).exists()",
+            "$uid": {
+              ".write": "auth != null && auth.uid === $uid && newData.exists()",
+              ".validate": "newData.isString() && newData.val() === newData.parent().parent().parent().parent().child('keys').child($sid).val()"
+            }
+          },
+          "participants": {
+            ".read": "auth != null && data.parent().child('owners').child(auth.uid).exists()",
+            "$uid": {
+              ".read": "auth != null && auth.uid === $uid",
+              ".write": "auth != null && ((auth.uid === $uid && (!newData.exists() || root.child('managerFears/sessions/' + $sid + '/meta/closed').val() === false)) || (!newData.exists() && root.child('managerFears/sessions/' + $sid + '/owners/' + auth.uid).exists()))",
+              ".validate": "newData.hasChildren(['name', 'role', 'order', 'levels', 'updatedAt'])",
+              "name": {
+                ".validate": "newData.isString() && newData.val().length <= 50 && ((root.child('managerFears/sessions/' + $sid + '/meta/named').val() === true && newData.val().length >= 1) || (root.child('managerFears/sessions/' + $sid + '/meta/named').val() === false && newData.val() === ''))"
+              },
+              "role": {
+                ".validate": "newData.isString() && (newData.val() === 'self' || (newData.val() === 'mirror' && root.child('managerFears/sessions/' + $sid + '/meta/kind').val() === 'mirror'))"
+              },
+              "order": {
+                ".validate": "newData.isString() && newData.val().matches(/^((usefulness|capability|control|legitimacy|mastery|posture|distance|reputation|accountability|arbitration),){9}(usefulness|capability|control|legitimacy|mastery|posture|distance|reputation|accountability|arbitration)$/)"
+              },
+              "levels": {
+                ".validate": "newData.hasChildren(['usefulness', 'capability', 'control', 'legitimacy', 'mastery', 'posture', 'distance', 'reputation', 'accountability', 'arbitration'])",
+                "$motivator": {
+                  ".validate": "$motivator.matches(/^(usefulness|capability|control|legitimacy|mastery|posture|distance|reputation|accountability|arbitration)$/) && newData.isNumber() && (newData.val() === -2 || newData.val() === -1 || newData.val() === 0 || newData.val() === 1 || newData.val() === 2)"
+                }
+              },
+              "updatedAt": {
+                ".validate": "newData.isNumber() && newData.val() === now"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      },
+      "$other": {
+        ".validate": false
+      }
+    }
+  }
+}
