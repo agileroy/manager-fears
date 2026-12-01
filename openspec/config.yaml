@@ -9,7 +9,8 @@ context: |
   Dix craintes : usefulness, capability, control, legitimacy, mastery, posture, distance, reputation, accountability, arbitration.
   Noms, craintes et phrases « Je crains… » viennent du jeu ; pictogrammes, pièges, pas de côté et questions sont une création originale.
   Les illustrations du jeu ne sont pas reprises.
-  Interface en français uniquement (structure i18n gardée pour une version anglaise).
+  Interface en français et en anglais (site/js/i18n.js, mêmes clés dans les deux langues ; la page des ateliers a un bloc par langue).
+  Noms anglais des cartes : Usefulness, Capability, Control, Legitimacy, Mastery, Stance, Perspective, Reputation, Accountability, Arbitration.
   Hébergement : site statique sur GitHub Pages (https://agileroy.github.io/manager-fears/), sans serveur.
   Exercice seul : aucune donnée ne quitte le navigateur, Firebase n'est pas chargé.
   Séances de groupe (equipe.html) : « entre managers » et « regards croisés » (manager vs perception de l'équipe).

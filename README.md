@@ -1,6 +1,6 @@
 # Managers Fears
 
-Outil en ligne pour le jeu de cartes **Managers Fears** de [Jean-Christophe Pagès](https://www.linkedin.com/in/jcpages/) : dix cartes qui nomment les craintes des managers face au lâcher-prise. Seul, en coaching ou en groupe : classer ses craintes, voir comment elles évoluent, en tirer des actions concrètes.
+Outil en ligne (français et anglais) pour le jeu de cartes **Managers Fears** de [Jean-Christophe Pagès](https://www.linkedin.com/in/jcpages/) : dix cartes qui nomment les craintes des managers face au lâcher-prise. Seul, en coaching ou en groupe : classer ses craintes, voir comment elles évoluent, en tirer des actions concrètes.
 
 **Ouvrir l'outil :** https://agileroy.github.io/manager-fears/ · **Les ateliers :** https://agileroy.github.io/manager-fears/ateliers.html
 
@@ -37,7 +37,7 @@ Nominatif ou anonyme, partage volontaire (jamais les actions ni les notes), retr
 Site statique (HTML, CSS, JavaScript en modules, sans build), publié sur GitHub Pages.
 
 - `site/js/core.js` : logique pure (classement, positions, top 3, compte rendu, fichiers), testée avec Node.js ;
-- `site/js/i18n.js` : textes et contenu des cartes (français ; structure prête pour l'anglais) ;
+- `site/js/i18n.js` : textes et contenu des cartes, en français et en anglais (bouton FR / EN, ou `?lang=en`) ;
 - `site/js/icons.js` : pictogrammes originaux ;
 - `site/js/app.js` : exercice ; `site/js/shared.js` : briques communes ; `site/js/guide.js` : page des ateliers ;
 - `site/js/team-core.js` : séances de groupe, logique pure (dont la comparaison des regards croisés) ;

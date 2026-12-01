@@ -7,7 +7,7 @@ import {
 } from './core.js?v=__VERSION__';
 import {
   $, $$, esc, stackMQ, reduceMotion, isStacked, posOf, initialLang, rememberLang, today, announce, toast,
-  copyText, card as cardFor, lanesBoard as lanesBoardFor, rankBoard, levelLabelsFor, setupTheme,
+  copyText, applyStatic, card as cardFor, lanesBoard as lanesBoardFor, rankBoard, levelLabelsFor, setupTheme,
   cardDetailBody, showCardDetail, hideCardDetail, refreshCardDetail,
   actionRowHtml, applyActionInput, formatDate, printActionsHtml, slugify, downloadJson,
 } from './shared.js?v=__VERSION__';
@@ -68,6 +68,7 @@ function renderChrome() {
     const current = n === state.step;
     return `<li><button type="button" data-step="${n}" ${n > state.reached || (n > 2 && !rankingDone(state)) ? 'disabled' : ''} ${current ? 'aria-current="step"' : ''} aria-label="${esc(`${tx.stepOf(i + 1, steps.length)} : ${label}`)}"><span class="step-n">${i + 1}</span><span class="step-label">${esc(label)}</span></button></li>`;
   }).join('');
+  applyStatic(lang);
   $('#footer-text').textContent = tx.footer;
   $('#host-link').textContent = tx.hostLink;
   team.renderBanner();

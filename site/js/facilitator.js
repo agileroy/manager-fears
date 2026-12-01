@@ -3,7 +3,7 @@
 
 import { FEARS, UI } from './i18n.js?v=__VERSION__';
 import {
-  $, $$, esc, stackMQ, initialLang, rememberLang, toast, copyText, card, lanesBoard, rankBoard, levelLabelsFor, setupTheme, qrSvg,
+  $, $$, esc, applyStatic, stackMQ, initialLang, rememberLang, toast, copyText, card, lanesBoard, rankBoard, levelLabelsFor, setupTheme, qrSvg,
   showCardDetail, refreshCardDetail, today,
   actionRowHtml, applyActionInput, formatDate, printActionsHtml, actionsNotesLines, slugify, downloadJson,
 } from './shared.js?v=__VERSION__';
@@ -618,7 +618,7 @@ function render() {
   document.title = `${meta?.title ? `${meta.title} · ` : ''}${tx.fTitle} · Managers Fears`;
   $('#host-tag').textContent = tx.fTitle;
   $('#footer-text').textContent = tx.footer;
-  $$('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+  applyStatic(lang);
   updateTheme?.();
   refreshCardDetail(lang);
   if (view === 'home') {

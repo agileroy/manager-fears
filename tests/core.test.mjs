@@ -23,6 +23,31 @@ test('chaque crainte a son contenu complet', () => {
   assert.equal(new Set(IDS.map((id) => FEARS[id].fr.name)).size, 10);
 });
 
+test('interface : mêmes textes en français et en anglais, même type', () => {
+  assert.deepEqual(LANGS, ['fr', 'en']);
+  const fr = UI.fr;
+  const en = UI.en;
+  assert.deepEqual(Object.keys(en).sort(), Object.keys(fr).sort());
+  for (const key of Object.keys(fr)) {
+    assert.equal(typeof en[key], typeof fr[key], key);
+    if (Array.isArray(fr[key])) assert.equal(en[key].length, fr[key].length, key);
+  }
+  for (const id of IDS) {
+    for (const key of ['traps', 'steps', 'questions']) assert.equal(FEARS[id].en[key].length, FEARS[id].fr[key].length, `${id}/${key}`);
+  }
+  assert.equal(new Set(IDS.map((id) => FEARS[id].en.name)).size, 10);
+});
+
+test('compte rendu en anglais', () => {
+  const s = newSession();
+  s.levels.arbitration = 1;
+  const en = buildReport(s, UI.en, (id) => FEARS[id].en.name);
+  assert.match(en, /Topic: my fears today/);
+  assert.match(en, /1\. Arbitration: Stronger/);
+  assert.match(en, /Top 3: Arbitration, Accountability, Reputation/);
+  assert.match(en, /Growing: Arbitration/);
+});
+
 test('les libellés des positions existent pour les deux sujets', () => {
   for (const lang of LANGS) {
     for (const lv of ['-2', '-1', '0', '1', '2']) {

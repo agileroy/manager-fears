@@ -28,6 +28,18 @@ export function initialLang() {
   return 'fr';
 }
 
+/** Textes fixes des pages (lien d'évitement, pied de page, groupe de langues) : attribut data-i18n. */
+export function applyStatic(lang) {
+  const tx = UI[lang];
+  document.documentElement.lang = tx.htmlLang;
+  document.querySelectorAll('[data-i18n]').forEach((el) => {
+    const value = tx[el.dataset.i18n];
+    if (typeof value === 'string') el.textContent = value;
+  });
+  document.querySelectorAll('.lang').forEach((g) => g.setAttribute('aria-label', tx.langLabel));
+  document.querySelectorAll('.lang button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+}
+
 export function rememberLang(lang) {
   try { localStorage.setItem(LANG_KEY, lang); } catch { /* non mémorisé */ }
   const url = new URL(location.href);

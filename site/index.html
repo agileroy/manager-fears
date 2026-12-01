@@ -17,7 +17,7 @@
   <script type="module" src="js/app.js?v=__VERSION__"></script>
 </head>
 <body>
-  <a class="skip" href="#main">Aller au contenu</a>
+  <a class="skip" href="#main" data-i18n="skipLink">Aller au contenu</a>
   <header class="topbar">
     <a class="brand" href="./">
       <svg class="brand-mark" viewBox="0 0 40 32" aria-hidden="true">
@@ -30,6 +30,10 @@
     </a>
     <ol class="stepper" id="stepper"></ol>
     <div class="tools">
+      <div class="lang" role="group" aria-label="Langue">
+        <button type="button" data-lang="fr" aria-pressed="true">FR</button>
+        <button type="button" data-lang="en" aria-pressed="false">EN</button>
+      </div>
       <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Passer en thème sombre">
         <svg class="moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
         <svg class="sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
@@ -43,7 +47,7 @@
 
   <footer class="wrap footer">
     <p id="footer-text"></p>
-    <p><a href="ateliers.html">Les ateliers</a> · <a id="host-link" href="equipe.html">Animer une séance de groupe</a> · <a href="https://agileroy.github.io/outils/">Boîte à outils</a> · <a href="https://www.linkedin.com/in/jcpages/" target="_blank" rel="noopener">Jean-Christophe Pagès sur LinkedIn</a></p>
+    <p><a href="ateliers.html" data-i18n="guideFooter">Les ateliers</a> · <a id="host-link" href="equipe.html">Animer une séance de groupe</a> · <a href="https://agileroy.github.io/outils/" data-i18n="toolbox">Boîte à outils</a> · <a href="https://www.linkedin.com/in/jcpages/" target="_blank" rel="noopener" data-i18n="linkedinLink">Jean-Christophe Pagès sur LinkedIn</a></p>
   </footer>
 
   <input type="file" id="file-input" accept="application/json,.json" hidden>
