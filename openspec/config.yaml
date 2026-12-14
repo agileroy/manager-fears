@@ -16,7 +16,7 @@ context: |
   Séances de groupe (equipe.html) : « entre managers » et « regards croisés » (manager vs perception de l'équipe).
   Firebase Realtime Database du projet moving-motivators-vleroy, partagé avec Moving Motivators, branche managerFears.
   Les règles se publient d'un seul bloc : le job GitHub Actions fusionne nos règles avec celles du dépôt
-  moving-motivators (scripts/merge-rules.mjs) avant de publier ; Moving Motivators doit faire de même en sens inverse.
+  moving-motivators et fearless-teams (scripts/merge-rules.mjs) avant de publier ; ces deux outils font de même.
   Seuls les classements partagés volontairement vont dans la base ; jamais les actions ni les notes.
   Le VPN de l'entreprise (proxy Zscaler) bloque Firebase : séance de groupe hors VPN ou depuis un téléphone.
   Stack : HTML/CSS/JavaScript vanilla en modules ES, sans framework ni étape de build (dossier site/).

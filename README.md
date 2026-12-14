@@ -61,7 +61,7 @@ managerFears/
 
 Les règles d'une Realtime Database se publient **d'un seul bloc** : publier le `database.rules.json` d'un outil seul effacerait la branche de l'autre. Chaque dépôt garde donc sa branche, et le job `rules` du workflow lit le fichier de Moving Motivators dans son dépôt, fusionne les deux (`scripts/merge-rules.mjs`) puis publie. Si le fichier de Moving Motivators est illisible, rien n'est publié.
 
-Moving Motivators fait la même fusion en sens inverse : un push sur l'un ou l'autre dépôt publie toujours les deux branches.
+Moving Motivators et [Fearless Teams](https://github.com/agileroy/fearless-teams) (branche `fearlessTeams`) partagent aussi le projet : le job lit les règles des deux autres dépôts et les fusionne avec les nôtres, et ils font de même : un push sur l'un des trois dépôts publie toujours les trois branches.
 
 **Secret** : ajouter `FIREBASE_SERVICE_ACCOUNT` (le même compte de service que Moving Motivators) dans les secrets du dépôt ; sans lui, le job est sauté avec un avertissement.
 
