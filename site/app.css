@@ -813,3 +813,7 @@ blockquote.tagline { border-left-color: var(--band, var(--brand)); }
 .stepper button:not(:disabled):hover { color: #fff; background: rgba(255, 255, 255, .14); }
 .brand-mark { filter: drop-shadow(0 1px 1px rgba(0, 0, 0, .2)); }
 .intro .archive-note, .intro .count-pill { background: rgba(255, 255, 255, .16); color: #fff; border-color: rgba(255, 255, 255, .35); }
+
+/* Bouton du tuto vidéo, posé sur le bandeau cramoisi de l'étape 1 */
+.intro .tuto { margin: 4px 0 0; }
+.intro .tuto-btn { --accent: #ffffff; }

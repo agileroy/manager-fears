@@ -32,6 +32,10 @@ Nominatif ou anonyme, partage volontaire (jamais les actions ni les notes), retr
 
 `ateliers.html` reprend les six idées d'ateliers du guide de facilitation de Jean-Christophe Pagès (texte d'origine) et dit, pour chacune, ce que l'outil apporte.
 
+## Tuto vidéo
+
+Un tuto de 1 min 30 (bouton « Voir le tuto vidéo » à l'étape Découvrir, en français) montre l'exercice seul de bout en bout (découvrir, classer, situer, débriefer), puis la séance de groupe et les six formats d'atelier. Fichiers : `site/video/tuto.mp4`, aperçu `.jpg`, sous-titres `.vtt` ; composant `site/js/tuto-video.js` (rien n'est chargé avant le clic).
+
 ## Architecture
 
 Thème aux couleurs du jeu : cramoisi de la couverture, cartes reproduites avec leur bandeau de couleur, titres en Bebas Neue et texte en Nunito (polices auto-hébergées dans `site/fonts`, licence SIL OFL), thème clair et sombre.
