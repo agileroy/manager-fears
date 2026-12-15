@@ -329,7 +329,7 @@ export const FEARS = {
   },
   accountability: {
     hue: 336,
-    band: '#D74760',
+    band: '#C8405A',
     fr: {
       name: 'Responsabilité',
       fear: 'Crainte d\'être tenu responsable si ça échoue',

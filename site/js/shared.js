@@ -79,8 +79,16 @@ export async function copyText(text) {
 
 export const levelLabelsFor = (lang, mode) => (mode === 'change' ? UI[lang].levelsChange : UI[lang].levelsToday);
 
+/** Encre lisible sur un bandeau de couleur : blanc s'il atteint un contraste de 4,5:1, sinon encre sombre. */
+export function bandInk(hex) {
+  const [r, g, b] = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255)
+    .map((v) => (v <= 0.03928 ? v / 12.92 : ((v + 0.055) / 1.055) ** 2.4));
+  const lum = 0.2126 * r + 0.7152 * g + 0.0722 * b;
+  return 1.05 / (lum + 0.05) >= 4.5 ? '#fff' : '#241B1E';
+}
+
 export function card(id, lang, cls = '') {
-  return `<div class="mcard ${cls}" style="--h:${FEARS[id].hue};--band:${FEARS[id].band}" data-id="${id}">${icon(id)}<span class="mcard-name">${esc(FEARS[id][lang].name)}</span></div>`;
+  return `<div class="mcard ${cls}" style="--h:${FEARS[id].hue};--band:${FEARS[id].band};--band-ink:${bandInk(FEARS[id].band)}" data-id="${id}">${icon(id)}<span class="mcard-name">${esc(FEARS[id][lang].name)}</span></div>`;
 }
 
 /** Classement en lecture seule (débrief des séances « regards croisés ») : de la moins présente à la plus forte. */

@@ -66,7 +66,7 @@ function renderChrome() {
   $('#stepper').innerHTML = steps.map((n, i) => {
     const label = tx.steps[n - 1];
     const current = n === state.step;
-    return `<li><button type="button" data-step="${n}" ${n > state.reached || (n > 2 && !rankingDone(state)) ? 'disabled' : ''} ${current ? 'aria-current="step"' : ''} aria-label="${esc(`${tx.stepOf(i + 1, steps.length)} : ${label}`)}"><span class="step-n">${i + 1}</span><span class="step-label">${esc(label)}</span></button></li>`;
+    return `<li><button type="button" data-step="${n}" ${n > state.reached || (n > 2 && !rankingDone(state)) ? 'disabled' : ''} ${current ? 'aria-current="step"' : ''}><span class="step-n">${i + 1}</span><span class="step-label">${esc(label)}</span><span class="sr-only"> (${esc(tx.stepOf(i + 1, steps.length))})</span></button></li>`;
   }).join('');
   applyStatic(lang);
   $('#footer-text').textContent = tx.footer;

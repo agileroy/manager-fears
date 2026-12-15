@@ -783,7 +783,7 @@ h4 { font-size: 21px; }
 /* Les cartes, comme dans le jeu */
 .mcard { background: var(--card-face); border: 0; padding: 0 0 8px; gap: 4px; justify-content: flex-start; border-radius: 10px; color: #2B2326; }
 .mcard::before { display: none; }
-.mcard-name { order: -1; align-self: stretch; background: var(--band, hsl(var(--h) var(--c-band))); color: #fff; font-family: var(--display); font-weight: 400;
+.mcard-name { order: -1; align-self: stretch; background: var(--band, hsl(var(--h) var(--c-band))); color: var(--band-ink, #fff); font-family: var(--display); font-weight: 400;
   font-size: clamp(10px, 16cqi, 24px); letter-spacing: .01em; text-transform: uppercase; padding: 7% 4px 5%; line-height: 1;
   hyphens: none; overflow-wrap: normal; white-space: nowrap; overflow: hidden; text-overflow: clip; text-align: center; }
 .mcard-icon.mcard-ill { width: 82%; margin: auto; border-radius: 0; }
@@ -793,11 +793,11 @@ h4 { font-size: 21px; }
 .mcard--full .mcard-name { font-size: 28px; }
 @media (max-width: 760px) {
   .mcard--board { border-left: 8px solid var(--band) !important; padding: 4px 10px; justify-content: flex-start; }
-  .mcard--board .mcard-name { order: 0; align-self: auto; background: none; color: var(--band); padding: 0; font-size: clamp(14px, 12.5cqi, 21px); text-align: left; }
+  .mcard--board .mcard-name { order: 0; align-self: auto; background: none; color: color-mix(in srgb, var(--band) 55%, var(--fg)); padding: 0; font-size: clamp(14px, 12.5cqi, 21px); text-align: left; }
   .mcard--board .mcard-icon.mcard-ill { width: 34px; margin: 0; }
 }
 .mlane .tlane-head .mcard { border-left: 8px solid var(--band); }
-.mlane .tlane-head .mcard-name { order: 0; align-self: auto; background: none; color: var(--band); padding: 0; font-size: 21px; text-align: left; }
+.mlane .tlane-head .mcard-name { order: 0; align-self: auto; background: none; color: color-mix(in srgb, var(--band) 55%, var(--fg)); padding: 0; font-size: 21px; text-align: left; }
 .mlane .tlane-head .mcard-icon.mcard-ill { width: 30px; margin: 0; }
 @media (min-width: 761px) {
   .tlane-head .mcard--board .mcard-name { font-size: clamp(9px, 15cqi, 18px); }
